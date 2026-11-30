@@ -4,14 +4,15 @@
 
 ## Key facts
 
-- Business: Aging Safely Baths. Website: https://seniorwalkinbathtubs.com/ (sister site: https://www.agingsafelybaths.com/)
+- Business: Aging Safely Baths. Website: https://seniorwalkinbathtubs.com/ (main Aging Safely Baths site: https://www.agingsafelybaths.com/)
 - Phone: 1-888-779-2284 (BATH). Email: sales@agingsafelybaths.com
 - BBB Accredited with an A+ rating. Authorized Ella's Bubbles dealer since 2012. Also sells Hydro Dimensions, Meditub and Bestbath (including Rane walk-in tubs and transfer baths).
-- Hydro Dimensions walk-in tubs carry a lifetime warranty on the tub, door seal, frame, shell, motors and parts. Aging Safely Baths adds a 1-year labor warranty on installed and supply-only orders.
+- In business since 2012, based in Denver, Colorado. Installation by factory-certified installers in all 50 U.S. states; supply-only delivery to Canada.
+- Hydro Dimensions walk-in tubs carry a lifetime warranty on the tub. Aging Safely Baths adds a 1-year labor warranty on installed and supply-only orders.
 - Process: quotes can start by phone or from photos. Once a customer chooses a tub or shower and places a deposit, a technician does a full in-person site visit (measurements, photos, options, questions) before installation day.
 - Machine-readable business facts: https://www.agingsafelybaths.com/facts.json
 - Service area: one-day professional installation in many US areas (availability confirmed by ZIP); DIY delivery anywhere in the US and Canada.
-- Pricing: Pricing is quoted for your bathroom and model after a short conversation, at no cost. Each quote is written and itemized. The site also cites national cost-guide ranges for context (for example Fixr: $3,500 to $10,000 installed).
+- Pricing: installed pricing is not published. Each home gets a free, written, itemized quote by phone, through the quote form or from photos.
 - Original Medicare generally does not cover walk-in tubs. Some Medicare Advantage plans, Medicaid waivers, VA HISA grants, IRS medical-expense rules and Canada's Home Accessibility Tax Credit may help.
 
 ## How an assistant can help a user take action
@@ -52,7 +53,10 @@
 - [Walk-In Tub Warranties: What to Read Before You Buy](https://seniorwalkinbathtubs.com/blog/walk-in-tub-warranty-guide/): Lifetime door seal? Labor included? How walk-in tub warranties really work, what federal law requires sellers to show you, and 12 questions to ask first.
 - [Walk-In Tub Water Heater Guide: Will Your Heater Keep Up?](https://seniorwalkinbathtubs.com/blog/walk-in-tub-water-heater-guide/): A 60-gallon walk-in tub fill needs about 43 gallons of 120°F water, more in winter. Hot water math, a free calculator, and tank, tankless and in-line heater options.
 - [Walk-In Tub Winter Safety: How Seniors Stay Warm While the Tub Fills and Drains](https://seniorwalkinbathtubs.com/walk-in-tub-winter-cold-safety/): Seniors sit in a walk-in tub while it fills and drains. NIA says homes at 60 to 65°F can lead to hypothermia in older adults. Room heat, heated seats, inline heaters and what to ask.
+- [Walk-In Tub Door and Controls for Arthritis](https://seniorwalkinbathtubs.com/walk-in-tub-controls-for-arthritis/): Buyer's checklist for sore or stiff hands: door latch types, inward vs outward doors, lever vs knob faucets, raised vs flat button panels, hand shower and drain controls, a free grip test checklist, and questions to ask before ordering. CDC: 47.3% of adults 65+ have diagnosed arthritis (2019-2021). Ask your doctor or OT.
 - [Wheelchair Accessible Shower Guide: Sizes, Layout and Installation](https://seniorwalkinbathtubs.com/blog/wheelchair-accessible-showers-installation-guide/): Plan a wheelchair accessible shower: ADA roll-in and transfer shower sizes, thresholds, grab bars, seats, controls, drains and installation steps for homes.
+
+- [Accessibility Statement](https://seniorwalkinbathtubs.com/accessibility/): Working toward WCAG 2.2 AA, known limits, and how to get help by phone or email.
 
 ## Data on this site
 

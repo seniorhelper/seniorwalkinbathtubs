@@ -1,0 +1,318 @@
+{
+ "character": {
+  "name": "Edith",
+  "role": "Walk-in tub buying helper",
+  "greeting": "Hello, I'm Edith. I help people choose a walk-in tub for themselves, from sizes and features to help with paying. What would you like to know?",
+  "bubble": "Hello, I'm Edith. Shopping for your own walk-in tub? Ask me.",
+  "colors": {
+   "skin": "#e2b48f",
+   "hair": "#bfc3c9",
+   "outfit": "#7a3b5e",
+   "accent": "#f2c14e"
+  },
+  "hairStyle": "curly",
+  "accessory": "glasses",
+  "faceShape": "heart"
+ },
+ "phone": "1-888-779-2284",
+ "quoteUrl": "/get-a-quote/",
+ "quickReplies": [
+  "What does it cost?",
+  "Will Medicare pay?",
+  "Small bathroom?",
+  "Sore hands and controls",
+  "Talk to a person"
+ ],
+ "fallbackReplies": [
+  "What does it cost?",
+  "Will Medicare pay?",
+  "How do I measure?",
+  "Talk to a person"
+ ],
+ "siteKB": [
+  {
+   "id": "cost-guide",
+   "patterns": [
+    "what does a walk in tub cost",
+    "how much is a walk in tub",
+    "walk in tub price",
+    "cost of a walk in tub for seniors",
+    "what does it cost"
+   ],
+   "answer": "We don't post one price, because the tub, the bathroom and the install all change it. Our <a href=\"/walk-in-tub-cost/\">walk-in tub cost guide</a> explains what drives the number, with national ranges from published cost guides. For your home, ask for a <a href=\"{quote}\">free written quote</a> or call {phone}.",
+   "followups": [
+    "Will Medicare pay?",
+    "Is it tax deductible?"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "medicare",
+   "patterns": [
+    "will medicare pay",
+    "does medicare cover walk in tubs",
+    "medicare walk in tub",
+    "medicare advantage bathroom",
+    "grants for walk in tub"
+   ],
+   "answer": "Original Medicare generally does not pay for walk-in tubs. Some Medicare Advantage plans, Medicaid waivers and VA grants may help. Our page on <a href=\"/walk-in-tub-medicare-grants/\">Medicare, grants and VA help</a> lays out each option with sources.",
+   "followups": [
+    "Other insurance?",
+    "Is it tax deductible?"
+   ]
+  },
+  {
+   "id": "insurance-site",
+   "patterns": [
+    "other insurance",
+    "does insurance cover a walk in tub",
+    "long term care insurance tub",
+    "rebates for walk in tubs"
+   ],
+   "answer": "Most health insurance treats a walk-in tub as a home change, not medical equipment, but there are exceptions. See <a href=\"/walk-in-tub-insurance-and-rebates/\">insurance and rebates</a> for who may pay and how to ask.",
+   "followups": [
+    "Letter from my doctor?",
+    "Will Medicare pay?"
+   ]
+  },
+  {
+   "id": "tax",
+   "patterns": [
+    "is it tax deductible",
+    "tax deduction walk in tub",
+    "irs medical expense tub",
+    "write off a walk in tub"
+   ],
+   "answer": "It may qualify as a medical expense under IRS Publication 502, but only in some cases and only if you itemize. Try our <a href=\"/walk-in-tub-tax-deduction/\">tax deduction estimator</a>, then check with a tax professional.",
+   "followups": [
+    "Letter from my doctor?"
+   ]
+  },
+  {
+   "id": "lmn",
+   "patterns": [
+    "letter from my doctor",
+    "letter of medical necessity",
+    "doctor letter walk in tub",
+    "prescription for walk in tub"
+   ],
+   "answer": "A letter of medical necessity can help with HSA, FSA, tax and some grant paperwork. Our <a href=\"/walk-in-tub-letter-of-medical-necessity/\">letter builder</a> gives your clinician a clear draft to edit.",
+   "followups": [
+    "Is it tax deductible?",
+    "Will Medicare pay?"
+   ]
+  },
+  {
+   "id": "buy-online",
+   "patterns": [
+    "buy a walk in tub online",
+    "ship a tub to my house",
+    "diy walk in tub",
+    "my own contractor installs it",
+    "delivery only"
+   ],
+   "answer": "Yes, we can ship a walk-in tub to your door anywhere in the US or Canada for your own contractor to install. See <a href=\"/buy-walk-in-tub-online/\">buying a walk-in tub online</a> for how delivery works.",
+   "followups": [
+    "How long does install take?",
+    "How do I measure?"
+   ]
+  },
+  {
+   "id": "install-site",
+   "patterns": [
+    "how long does install take",
+    "one day installation",
+    "installation process",
+    "what happens on install day"
+   ],
+   "answer": "Most installs take one day, done by factory-certified installers. Our <a href=\"/walk-in-tub-installation/\">installation guide</a> walks through the steps and how to get the room ready.",
+   "followups": [
+    "How do quotes work?",
+    "Talk to a person"
+   ]
+  },
+  {
+   "id": "small-bath",
+   "patterns": [
+    "small bathroom",
+    "compact walk in tub",
+    "will a walk in tub fit a small bathroom",
+    "short tub space",
+    "tiny bathroom tub"
+   ],
+   "answer": "Compact walk-in tubs fit many smaller bathrooms. Our page on <a href=\"/small-walk-in-tubs/\">small walk-in tubs</a> shows the sizes and what to measure first.",
+   "followups": [
+    "How do I measure?",
+    "Door types?"
+   ]
+  },
+  {
+   "id": "bariatric-site",
+   "patterns": [
+    "bariatric walk in tub",
+    "extra wide walk in tub",
+    "big and tall tub",
+    "wider seat",
+    "larger bather"
+   ],
+   "answer": "Bariatric tubs have wider seats and doors and more room inside. See <a href=\"/bariatric-walk-in-tubs/\">bariatric walk-in tubs</a> for widths and weight ratings to ask about.",
+   "followups": [
+    "How do I measure?"
+   ]
+  },
+  {
+   "id": "wheelchair",
+   "patterns": [
+    "wheelchair tubs",
+    "wheelchair walk in tub",
+    "transfer tub",
+    "i use a wheelchair",
+    "slide in from wheelchair"
+   ],
+   "answer": "Some walk-in tubs have an outward door and a transfer seat so you can slide over from a wheelchair. Read <a href=\"/wheelchair-accessible-walk-in-tubs/\">wheelchair-accessible walk-in tubs</a> and ask your OT about your transfer.",
+   "followups": [
+    "Walk-in tub or shower?"
+   ]
+  },
+  {
+   "id": "hydrotherapy",
+   "patterns": [
+    "jets",
+    "hydrotherapy tub",
+    "air jets or water jets",
+    "massage tub for seniors",
+    "whirlpool walk in tub"
+   ],
+   "answer": "Water jets and air jets may help some people relax. Ask your doctor first if you have heart, skin or blood pressure concerns. Our <a href=\"/hydrotherapy-walk-in-tubs/\">hydrotherapy tubs page</a> explains the options.",
+   "followups": [
+    "Sore hands and controls",
+    "What does it cost?"
+   ]
+  },
+  {
+   "id": "arthritis-controls",
+   "patterns": [
+    "sore hands and controls",
+    "arthritis in my hands",
+    "door handle hard to open",
+    "weak grip",
+    "lever faucet for arthritis"
+   ],
+   "answer": "Controls matter as much as the step. Look for long levers and big raised buttons you can push with a palm or knuckle. Our <a href=\"/walk-in-tub-controls-for-arthritis/\">arthritis controls guide</a> has a free grip test you can do at home. Ask your doctor or OT too.",
+   "followups": [
+    "Door types?",
+    "Small bathroom?"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "winter",
+   "patterns": [
+    "cold while it fills",
+    "winter bath cold",
+    "get cold in a walk in tub",
+    "heated seat",
+    "cold bathroom"
+   ],
+   "answer": "You sit in the tub while it fills and drains, so a cold room can be a problem. Our <a href=\"/walk-in-tub-winter-cold-safety/\">winter warmth guide</a> covers room heat, heated seats and what to ask.",
+   "followups": [
+    "Water heater size?"
+   ]
+  },
+  {
+   "id": "water-heater",
+   "patterns": [
+    "water heater size",
+    "will my water heater keep up",
+    "enough hot water",
+    "how big a water heater"
+   ],
+   "answer": "Walk-in tubs hold a lot of water, so check your heater first. Our <a href=\"/blog/walk-in-tub-water-heater-guide/\">water heater guide</a> has a free calculator.",
+   "followups": [
+    "Cold while it fills?"
+   ]
+  },
+  {
+   "id": "measure",
+   "patterns": [
+    "how do i measure",
+    "measure for a walk in tub",
+    "what size do i need",
+    "measure my bathroom"
+   ],
+   "answer": "It takes about ten minutes with a tape measure. Follow <a href=\"/blog/how-to-measure-for-a-walk-in-tub/\">how to measure for a walk-in tub</a>, or send us photos and measurements for a <a href=\"{quote}\">free quote</a>.",
+   "followups": [
+    "Small bathroom?",
+    "Send photos?"
+   ]
+  },
+  {
+   "id": "worth-it",
+   "patterns": [
+    "is a walk in tub worth it",
+    "are walk in tubs worth it",
+    "is it worth the money",
+    "pros and cons",
+    "should i get one"
+   ],
+   "answer": "It depends on how you bathe today and what is hard for you. Our honest look at <a href=\"/blog/are-walk-in-tubs-worth-it/\">whether walk-in tubs are worth it</a> lays out the pros, cons and costs.",
+   "followups": [
+    "Walk-in tub or shower?",
+    "What does it cost?"
+   ]
+  },
+  {
+   "id": "walkin-vs-shower",
+   "patterns": [
+    "walk in tub or shower",
+    "tub vs roll in shower",
+    "should i get a shower instead",
+    "which is better tub or shower"
+   ],
+   "answer": "A tub suits people who love to soak and can sit and stand with support. A roll-in shower suits wheelchair users and people who shuffle. Compare them in <a href=\"/blog/walk-in-tub-vs-roll-in-shower/\">walk-in tub vs. roll-in shower</a>.",
+   "followups": [
+    "Wheelchair tubs?",
+    "Talk to a person"
+   ]
+  },
+  {
+   "id": "warranty-guide",
+   "patterns": [
+    "warranty",
+    "what does the warranty cover",
+    "lifetime warranty",
+    "warranty fine print"
+   ],
+   "answer": "Hydro Dimensions tubs carry a lifetime warranty on the tub. Warranties differ by part and brand, so read our <a href=\"/blog/walk-in-tub-warranty-guide/\">warranty guide</a> before you buy.",
+   "followups": [
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "dementia-site",
+   "patterns": [
+    "dementia",
+    "memory loss bathing",
+    "alzheimers bath",
+    "spouse with dementia"
+   ],
+   "answer": "A calm, warm, unhurried routine helps most. See <a href=\"/blog/walk-in-tub-dementia-bathing-guide/\">walk-in tubs and dementia</a>, and ask the care team what fits.",
+   "followups": [
+    "Walk-in tub or shower?"
+   ]
+  },
+  {
+   "id": "fall-stats",
+   "patterns": [
+    "bathroom fall statistics",
+    "how many seniors fall",
+    "falls in the bathroom",
+    "fall facts"
+   ],
+   "answer": "The CDC says more than 1 in 4 adults 65+ fall each year, and most bathroom injuries come from falls. Our <a href=\"/blog/bathroom-fall-statistics-seniors/\">bathroom fall statistics</a> page charts the sources. A walk-in tub is designed to help reduce risk, but no bathroom can remove it.",
+   "followups": [
+    "Is a walk-in tub worth it?"
+   ]
+  }
+ ]
+}
