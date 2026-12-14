@@ -69,4 +69,4 @@
 
 - [Full text of every page](https://seniorwalkinbathtubs.com/llms-full.txt)
 - [XML sitemap](https://seniorwalkinbathtubs.com/sitemap.xml)
-- [Is a Walk-In Tub Tax Deductible? IRS Pub 502 Estimator](https://seniorwalkinbathtubs.com/walk-in-tub-tax-deduction/): Estimate the medical-expense deduction for a walk-in tub using IRS Publication 502, with the IRS wording quoted.
+- [Walk-In Tub Tax Deduction: Worked Example and Checklist](https://seniorwalkinbathtubs.com/walk-in-tub-tax-deduction/): A hypothetical worked example, the 7.5% of AGI floor, a records checklist and an estimator based on IRS Publication 502.
