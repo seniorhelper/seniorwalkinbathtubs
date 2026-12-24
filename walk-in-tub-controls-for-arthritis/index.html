@@ -712,6 +712,10 @@ tbody tr:nth-child(even) td{background:#f4f9fa}
 <script>(function(){function s(n,p){try{gtag('event',n,p)}catch(e){}}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a)s('phone_click',{phone_number:a.getAttribute('href').slice(4),link_text:(a.textContent||'').trim().slice(0,60)})},true);document.addEventListener('submit',function(e){var f=e.target;if(!f||f.getAttribute('role')==='search'||/search/i.test(f.id+' '+f.className+' '+(f.action||'')))return;var id=f.id||f.getAttribute('name')||f.className||'form';if(/estimat|calc/i.test(id+' '+(f.action||'')))s('estimator_use',{form_id:id});s('generate_lead',{form_id:id})},true);window.etAB=function(n,v){var k='etab_'+n,x;try{x=localStorage.getItem(k)}catch(e){}if(!x||v.indexOf(x)<0){x=v[Math.floor(Math.random()*v.length)];try{localStorage.setItem(k,x)}catch(e){}}s('ab_view',{experiment:n,variant:x});try{gtag('set','user_properties',{['ab_'+n]:x})}catch(e){}document.documentElement.setAttribute('data-ab-'+n,x);return x}})();</script>
 <style id="gripcheck-css">.gripcheck{background:#fff;border:2px solid #cfe3ea;border-radius:14px;padding:16px 18px;margin:18px 0}.gripcheck fieldset{border:0;margin:0 0 12px;padding:0}.gripcheck legend{font-weight:800;font-size:1.05rem;margin:0 0 6px;color:#0a2a33}.gripcheck label{display:flex;gap:12px;align-items:flex-start;min-height:44px;padding:8px 4px;font-size:1.05rem;line-height:1.45;cursor:pointer;color:#14323a}.gripcheck input[type=checkbox]{width:26px;height:26px;flex:0 0 26px;margin-top:1px;accent-color:#0b6b7a}.gripcheck input:focus-visible{outline:3px solid #0b6b7a;outline-offset:2px}.gc-out{background:#eef7f9;border-left:5px solid #0b6b7a;padding:12px 14px;margin:8px 0 0;font-weight:600;color:#0a2a33}</style>
 <style id="light-2612">.final .qbox,.final .qbox h2,.final .qbox label,.final .qbox .form-consent{color:#0a2a33}.page-hero{background:linear-gradient(120deg,#e4f3f1 0,#f7fcfb 55%,#fff6e4 100%)!important}.page-hero h1{color:#0a2a33}.page-hero .lead,.page-hero .meta-line,.page-hero .crumbs,.page-hero .crumbs li{color:#24404a}.page-hero .lead strong{color:#0a2a33}.page-hero .strip{background:#fff;color:#0a2a33}.page-hero .strip a{color:#0a4f57}.page-hero .meta-line a,.page-hero .crumbs a{color:#0a4f57}.page-hero .crumbs li+li::before{color:#48636b}.page-hero .btn.ghost{background:#fff;color:#0a2a33;border-color:#0a4f57}.page-hero .btn.ghost:hover{background:#0a4f57;color:#fff}@media (max-width:700px){.home-hero{padding-top:26px}}</style>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<link rel="manifest" href="/site.webmanifest">
+<script src="/install.js" defer></script>
 </head>
 <body data-type="blog">
 <a class="skip" href="#main">Skip to content</a>
@@ -897,7 +901,7 @@ document.querySelectorAll('form.qform').forEach(function(f){
   var ph=f.querySelector('input[name=phone]');
   if(ph&&ph.value.replace(/\D/g,'').length<10){say('err','Please enter a 10-digit phone number so we can call you back.');ph.focus();return}
   btn.disabled=true;btn.textContent='Sending…';
-  var url='https://formsubmit.co/ajax/'+addr(f.getAttribute('data-a'),f.getAttribute('data-b'));
+  var url='https://clients.eyetoad.com/lead/send.php';
   fetch(url,{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)})
   .then(function(r){return r.json().catch(function(){return{}})})
   .then(function(j){

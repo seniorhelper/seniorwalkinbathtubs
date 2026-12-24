@@ -2468,7 +2468,7 @@ We use the information you provide only to respond to your request, prepare quot
 
 ### How forms are delivered
 
-Our quote and contact forms are delivered to our team by email through FormSubmit, a third-party form processing service. FormSubmit processes the submitted information to deliver it to us. Please review FormSubmit’s own privacy terms for details about its handling of submissions.
+Form messages go straight to our own lead server, not to a third-party form service.
 
 ### Sharing
 
