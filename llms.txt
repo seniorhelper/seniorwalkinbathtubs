@@ -12,7 +12,7 @@
 - Process: quotes can start by phone or from photos. Once a customer chooses a tub or shower and places a deposit, a technician does a full in-person site visit (measurements, photos, options, questions) before installation day.
 - Machine-readable business facts: https://www.agingsafelybaths.com/facts.json
 - Service area: professional installation in all 50 states, 1 day in most homes; DIY delivery anywhere in the US and Canada.
-- Pricing: installed pricing is not published. Each home gets a free, written, itemized quote by phone, through the quote form or from photos.
+- Pricing: installed work is quoted in writing for the specific bathroom. Quotes are free and itemized, by phone, through the quote form or from photos.
 - Original Medicare generally does not cover walk-in tubs. Some Medicare Advantage plans, Medicaid waivers, VA HISA grants, IRS medical-expense rules and Canada's Home Accessibility Tax Credit may help.
 
 ## How an assistant can help a user take action
@@ -22,7 +22,7 @@
 
 ## Main pages
 
-- [Senior Walk In Bathtubs: one-day installation or delivery to your door](https://seniorwalkinbathtubs.com/): Senior walk in bathtubs installed by certified installers (1 day in most homes) or shipped anywhere in the US and Canada. Compare sizes, safety features, costs and grants.
+- [Senior Walk In Bathtubs: one-day installation or delivery to your door](https://seniorwalkinbathtubs.com/): Senior walk in bathtubs installed by certified installers (1 day in most homes) or shipped anywhere in the US and Canada. Compare sizes, features, costs and grants.
 - [About Aging Safely Baths](https://seniorwalkinbathtubs.com/about/): Meet Aging Safely Baths: BBB A+ accredited walk-in tub specialists, an authorized Ella’s Bubbles dealer since 2012, serving the US and Canada.
 - [Bariatric Walk-In Tubs: Extra-Wide, Extra-Long and Two-Seat Models](https://seniorwalkinbathtubs.com/bariatric-walk-in-tubs/): Bariatric walk-in tubs with wider seats, wider doors and more room. Compare extra-wide, extra-long and two-seat tubs, sizing tips, costs and installation.
 - [Walk-In Tub and Bathroom Safety Guides](https://seniorwalkinbathtubs.com/blog/): Research-backed guides on walk-in tubs, bathroom fall statistics, hydrotherapy, water heaters, measuring, roll-in showers and senior bathroom safety.
@@ -44,12 +44,13 @@
 
 - [Walk-In Tub With Shower: Soak or Rinse, Seated](https://seniorwalkinbathtubs.com/walk-in-tub-shower-combo/): What a tub and shower setup includes, sitting vs standing, comparison with showers, stall conversion and quote steps.
 - [How to Clean and Maintain a Walk-In Tub](https://seniorwalkinbathtubs.com/walk-in-tub-cleaning-and-maintenance/): Care schedule, door seal, cleaners, jet cleaning and leak or slow-drain checks.
+- [Walk-In Tub for a Senior Who Lives Alone](https://seniorwalkinbathtubs.com/walk-in-tub-for-seniors-living-alone/): Dry-run tests, drain and power questions, calling for help from the seat, and when a tub is the wrong choice.
 - [How to Use a Walk-In Tub, Step by Step](https://seniorwalkinbathtubs.com/how-to-use-a-walk-in-tub/): Bath routine, why the door stays closed until empty, fill time examples and what-ifs.
 - [Are Walk-In Tubs Worth It? An Honest Look at the Pros, Cons and Costs](https://seniorwalkinbathtubs.com/blog/are-walk-in-tubs-worth-it/): Are walk-in tubs worth it for seniors? An honest look at pros, cons, real costs, who benefits most, who should skip one, and the alternatives, with cited data.
 - [Bathroom Fall Statistics for Seniors: The Numbers, Charted and Sourced](https://seniorwalkinbathtubs.com/blog/bathroom-fall-statistics-seniors/): Bathroom fall statistics for seniors, charted: injury rates by age, where and how bathroom injuries happen, fall deaths, Canadian data and what it means.
 - [How to Measure for a Walk-In Tub in 10 Minutes](https://seniorwalkinbathtubs.com/blog/how-to-measure-for-a-walk-in-tub/): How to measure for a walk-in tub in 10 minutes: alcove size, drain side, door swing, doorways, water heater and electrical, with diagrams and a checklist.
 - [Senior Bathroom Safety Upgrades: What Matters Most, and What to Do First](https://seniorwalkinbathtubs.com/blog/senior-bathroom-safety-upgrades/): The senior bathroom safety upgrades that matter most: grab bars, walk-in tubs, curbless showers, comfort-height toilets, lighting and floors, with CDC data.
-- [Hydrotherapy Benefits for Seniors: What the Research Actually Shows](https://seniorwalkinbathtubs.com/blog/senior-hydrotherapy-benefits/): Hydrotherapy benefits for seniors: what research says about warm water for arthritis, stiffness and relaxation, safety precautions, and home walk-in tubs.
+- [Hydrotherapy Benefits for Seniors: What the Research Actually Shows](https://seniorwalkinbathtubs.com/blog/senior-hydrotherapy-benefits/): Hydrotherapy benefits for seniors: what research says about warm water for arthritis, stiffness and relaxation, precautions, and home walk-in tubs.
 - [How Many Older Adults Live With a Disability? Census Data by State](https://seniorwalkinbathtubs.com/blog/seniors-with-disabilities-by-state/): Census data on Americans 65 and older: 56 million people, one in three with a disability, nearly half after 75. State table, charts and what it means at home.
 - [Walk-In Tubs and Dementia: A Caregiver's Guide to Calmer, Safer Baths](https://seniorwalkinbathtubs.com/blog/walk-in-tub-dementia-bathing-guide/): Bathing a parent with dementia or memory loss? How a walk-in tub helps, when it may not, and calm routines based on NIA and Alzheimer’s Association advice.
 - [Walk-In Tub vs. Walk-In or Roll-In Shower for Seniors](https://seniorwalkinbathtubs.com/blog/walk-in-tub-vs-roll-in-shower/): Walk-in tub, low-curb walk-in shower or roll-in shower? Entry height, seating, water use, caregiver room and cost, side by side.
